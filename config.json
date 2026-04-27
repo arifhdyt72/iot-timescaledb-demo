@@ -1,0 +1,22 @@
+{
+    "baseUrl": "http://localhost:8088/",
+    "port": 8088,
+    "appName": "posgres-service",
+    "appEnv": "localhost",
+    "signatureKey": "b521c49c-58a0-4f38-bc37-ebc65dc27ae2",
+    "database": {
+        "host": "host.docker.internal",
+        "port": 5433,
+        "name": "iot-timescaledb",
+        "username": "postgres",
+        "password": "password123",
+        "maxOpenConnection": 100,
+        "maxIdleConnection": 50,
+        "maxLifetimeConnection": 600,
+        "maxIdleTime": 300
+    },
+    "rateLimiterMaxRequest": 1000,
+    "rateLimiterTimeSecond": 60,
+    "jwtSecretKey": "18fb79bc-6c68-433a-b60e-ec0618f66ee6",
+    "jwtExpirationTime": 1440
+}
